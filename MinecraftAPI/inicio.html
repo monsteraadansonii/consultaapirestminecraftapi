@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineHub - Servidores en Vivo</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap" />
+
+    <style>
+        body {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url("imagenes/natureminecraft.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .fuente-Tiny5 {
+            font-family: "Tiny5", sans-serif;
+        }
+
+        .fondo-dirt {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("imagenes/dirt.jpg");
+            background-repeat: repeat;
+            background-size: 96px;
+        }
+    </style>
+</head>
+<body class="text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fondo-dirt border-bottom border-success border-3 py-1 mb-4 fuente-Tiny5">
+        <div class="container">
+            <span class="navbar-brand fs-4 py-0 me-3 text-white user-select-none">MineHub</span>
+            <div class="navbar-nav me-auto gap-2">
+                <a class="nav-link active bg-success text-white px-3 py-1" aria-current="page" href="inicio.html">Servidores</a>
+                <a class="nav-link bg-black bg-opacity-50 text-white px-3 py-1" href="perfiles.html">Skins e IDs</a>
+                <a id="linkAdmin" class="nav-link bg-warning text-dark px-3 py-1 d-none" href="admin.html">Volver al Panel Admin</a>
+            </div>
+            <button class="btn btn-danger btn-sm rounded-0 px-3" onclick="cerrarSesion()">Cerrar sesión</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="mb-0 fuente-Tiny5 fs-3">Estado de Servidores Oficiales</h4>
+            <button class="btn btn-success btn-sm rounded-0 fuente-Tiny5 fs-6 px-3" onclick="cargarServidores()">Actualizar estado</button>
+        </div>
+
+        <div id="contenedorServidores" class="row g-3 mb-5"></div>
+
+        <h4 class="mb-3 fuente-Tiny5 fs-3">Jugadores Registrados</h4>
+        <div class="card bg-black border border-success border-opacity-50 rounded-0 shadow mb-5">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-dark table-hover align-middle mb-0">
+                        <thead>
+                            <tr class="border-bottom border-success">
+                                <th>Avatar</th>
+                                <th>Jugador</th>
+                                <th>Edición</th>
+                                <th>UUID / XUID</th>
+                                <th>Estatus</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaComunidad"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="JS/inicio.js"></script>
+</body>
+</html>

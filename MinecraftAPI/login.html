@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineHub - Iniciar Sesión</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap" />
+
+    <style>
+        body {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.68)), url("imagenes/minecraftbackground.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .fuente-Tiny5 {
+            font-family: "Tiny5", sans-serif;
+        }
+
+        .fondo-dirt {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("imagenes/dirt.jpg");
+            background-repeat: repeat;
+            background-size: 96px;
+        }
+    </style>
+</head>
+<body class="text-light d-flex align-items-center vh-100">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card bg-black text-light border border-success border-opacity-75 rounded-0 shadow-lg mt-5">
+                    
+                    <div class="card-header fondo-dirt border-bottom border-success border-3 text-center py-3 rounded-0">
+                        <h3 class="mb-0 fuente-Tiny5 fs-2 text-white">MineHub Portal</h3>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <div id="alertaError" class="alert alert-danger rounded-0 d-none">
+                            Usuario o contraseña incorrectos
+                        </div>
+
+                        <form id="formLogin">
+                            <div class="mb-3">
+                                <label class="form-label d-flex align-items-center gap-1">
+                                    <span class="material-symbols-outlined fs-5 text-success">person</span>
+                                    Usuario
+                                </label>
+                                <input type="text" id="usuario" class="form-control bg-dark text-light border-secondary rounded-0" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label d-flex align-items-center gap-1">
+                                    <span class="material-symbols-outlined fs-5 text-success">lock</span>
+                                    Contraseña
+                                </label>
+                                <input type="password" id="password" class="form-control bg-dark text-light border-secondary rounded-0" required>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100 rounded-0 fuente-Tiny5 fs-5">Entrar</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="JS/login.js"></script>
+</body>
+</html>
