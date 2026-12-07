@@ -6,26 +6,7 @@
     <title>MineHub - Panel Administrador</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap" />
-
-    <style>
-        body {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url("imagenes/natureminecraft.jpg");
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-
-        .fuente-Tiny5 {
-            font-family: "Tiny5", sans-serif;
-        }
-
-        .fondo-dirt {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("imagenes/dirt.jpg");
-            background-repeat: repeat;
-            background-size: 96px;
-        }
-    </style>
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body class="text-light">
 
@@ -35,7 +16,6 @@
             <div class="navbar-nav me-auto gap-2">
                 <a class="nav-link active bg-success text-white px-3 py-1" aria-current="page" href="admin.html">Panel de Control</a>
                 <a class="nav-link bg-black bg-opacity-50 text-white px-3 py-1" href="inicio.html">Vista Usuario</a>
-                <a class="nav-link bg-black bg-opacity-50 text-white px-3 py-1" href="perfiles.html">Buscador Skins</a>
             </div>
             <button class="btn btn-danger btn-sm rounded-0 px-3" onclick="cerrarSesion()">Cerrar sesión</button>
         </div>
@@ -130,3 +110,16 @@
                                         <th>Acciones</th>
                                     </tr>
                                 </thead>
+                                <tbody id="tablaAdminJugadores"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="JS/admin.js"></script>
+</body>
+</html>
