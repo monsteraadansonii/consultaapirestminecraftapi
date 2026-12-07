@@ -7,11 +7,11 @@ formLogin.addEventListener("submit", function(evento) {
     const usuario = document.getElementById("usuario").value.trim();
     const password = document.getElementById("password").value.trim();
 
-    if (usuario === "admin" && password === "1234") {
+    if (usuario === "admin" && password === "admin") {
         localStorage.setItem("rol", "admin");
         localStorage.setItem("usuarioActivo", "Administrador");
         window.location.href = "admin.html";
-    } else if (usuario === "jugador" && password === "1234") {
+    } else if (usuario === "paruxdddd22" && password === "hola") {
         localStorage.setItem("rol", "usuario");
         localStorage.setItem("usuarioActivo", "Jugador");
         window.location.href = "inicio.html";
