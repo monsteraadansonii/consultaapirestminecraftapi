@@ -1,0 +1,21 @@
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url("../imagenes/natureminecraft.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body.body-login {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.68)), url("../imagenes/minecraftbackground.jpg");
+}
+
+.fuente-Tiny5 {
+    font-family: "Tiny5", sans-serif;
+}
+
+.fondo-dirt {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../imagenes/dirt.jpg");
+    background-repeat: repeat;
+    background-size: 96px;
+}
